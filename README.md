@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=210&section=header&text=ALI%20SORATHIYA&fontSize=50&fontColor=F0F6FC&fontAlignY=40&desc=BACKEND%20DEVELOPER%20%20%7C%20%20SOFTWARE%20ENGINEERING&descSize=14&descColor=79B8F3&descAlignY=65" />
@@ -54,7 +53,7 @@ The technologies I use and explore while building applications.
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=javascript,typescript,java,c" />
+<img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,c" />
 
 <br/><br/>
 
@@ -72,7 +71,7 @@ The technologies I use and explore while building applications.
 
 **Infrastructure & Development Tools**
 
-<img src="https://skillicons.dev/icons?i=docker,aws,git,github,postman,vscode" />
+<img src="https://skillicons.dev/icons?i=docker,aws,githubactions,git,github,postman,vscode" />
 
 </div>
 
@@ -123,6 +122,7 @@ Working with API design, documentation, authentication and integrations.
 ### ORM & Application Services
 
 <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+<img src="https://img.shields.io/badge/Drizzle-000000?style=flat-square&logo=drizzle&logoColor=C5F74F" />
 <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" />
 <img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white" />
 
