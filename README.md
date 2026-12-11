@@ -24,7 +24,7 @@
 <tr>
 <td width="58%" valign="top">
 
-## A little stuff about me
+## A little about me
 
 I'm Ali, a developer interested in building applications and exploring the engineering behind them.
 
