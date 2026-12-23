@@ -63,7 +63,7 @@ The technologies I use and explore while building applications.
 
 <br/><br/>
 
-**Databases & Data Storage**
+**Databases**
 
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis" />
 
