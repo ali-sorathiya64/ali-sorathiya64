@@ -28,7 +28,7 @@
 
 I'm Ali, a developer interested in building applications and exploring the engineering behind them.
 
-My main focus is backend development, but I'm curious about different areas of software engineering — from databases and application architecture to distributed systems and AI-powered applications.
+My main focus is backend development, but I'm curious about different areas of software engineering from databases and application architecture to distributed systems and AI-powered applications.
 
 I enjoy learning by building, experimenting with new ideas, and understanding the reasoning behind technical decisions.
 
