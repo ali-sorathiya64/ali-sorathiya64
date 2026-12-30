@@ -132,7 +132,7 @@ Exploring data access patterns, persistence and application integrations.
 </tr>
 </table>
 
-## 03 / What I'm learning
+## 03 / What I am learning
 
 A few topics I keep coming back to:
 
